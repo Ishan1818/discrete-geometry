@@ -50,7 +50,9 @@ The closing release adds [40 papers on finite geometry and codes](finite-geometr
 
 ## Published results
 
-[Paperlane build of the shared Lean project](https://github.com/pragyaangaur/paperlane/actions/runs/51972135578) · [Source revision](https://github.com/pragyaangaur/discrete-geometry/tree/59e6b28/lean/DiscreteGeometry). The default target covers the convex-hull library. See [proof scope](CLOSURE.md) for each collection.
+[![Paperlane hull build passed](https://img.shields.io/badge/Paperlane-hull%20build%20passed-157f79)](https://github.com/pragyaangaur/paperlane/actions/runs/51972135578)
+
+Paperlane built the default convex-hull target at [59e6b28](https://github.com/pragyaangaur/discrete-geometry/tree/59e6b28/lean/DiscreteGeometry) with Lean 4.36.0 and reported zero `sorry` placeholders. The finite-geometry target is checked separately. See [proof scope](CLOSURE.md) for the distinction between principal results and supporting lemmas.
 
 Each badge opens the listed Hexagon revision in [Paperlane](https://pragyaangaur.dev/paperlane/). It links to the checker. Build status and proof scope appear separately.
 
