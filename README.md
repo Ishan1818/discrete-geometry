@@ -14,6 +14,10 @@
 
 The [literature audit](AUDIT.md) identifies **38 likely open families** among 115 overlapping entries. See the [final scope checks for F11 and F20](RESIDUALS.md). [Browse the shortlist](AUDIT.md#likely-open).
 
+[![Illustrations of 38 likely open problem families, labelled by catalogue ID](assets/38-problems.png)](AUDIT.md#likely-open)
+
+[What each diagram shows](DIAGRAMS.md) · [Full-size image](assets/38-problems.png)
+
 ## Work on a problem
 
 Pick a question yourself or give this repository to your AI agent. You can start with this prompt.
