@@ -444,7 +444,7 @@
   },
   "F16": {
     "status": "O",
-    "reason": "Existence of a 42-line resolving family in PG(6,2). The general Grassmann bound and FG008 witness do not exclude 42.",
+    "reason": "Existence of a 42-line resolving family in PG(6,2). The verified 43-line witness establishes an upper bound of 43. A lower bound of 40 is reported in Kurz's internal supplement, Contribution 16, pp. 107–108; that supplement is not publicly available, and its lower-bound argument has not been independently audited here. The linked public background reference, Bailey–Meagher (2011), gives general Grassmann-graph bounds but does not establish the specific lower bound of 40.",
     "related_source": "https://www.math.mun.ca/rbailey00/papers/grassmann.pdf",
     "group": "F16",
     "queries": [

@@ -114,7 +114,7 @@
       "slug": "grassmann-resolving",
       "paper": "manuscripts/grassmann-resolving/paper.pdf",
       "pages": 2,
-      "sha256": "3ad7c660933357183b2d5db702d076b18efe0de02e0b048d90a42661c5649a0a",
+      "sha256": "1cfad28931a1f3f94221f2e991be4c726555902ac34c5b33a55eeb17d20aefbe",
       "principal_declarations": [
         "FiniteGeometry.GrassmannResolving.exists_resolving_43"
       ],
