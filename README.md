@@ -56,7 +56,7 @@ The closing release adds [40 papers on finite geometry and codes](finite-geometr
 
 [![Paperlane status of the shared convex-hull library](https://pragyaangaur.dev/paperlane/lean/pragyaangaur/discrete-geometry.svg)](https://pragyaangaur.dev/paperlane/lean/pragyaangaur/discrete-geometry.html)
 
-The ten papers below share the default `DiscreteGeometry` build. Each badge shows the latest Paperlane status for that paper and opens the listed Hexagon revision. The report explains whether Lean covers the principal statement in its model or supporting results. See [proof scope](CLOSURE.md) for details. The finite-geometry target is checked separately.
+The papers below share the default `DiscreteGeometry` build. Each badge shows the latest Paperlane status for that paper and opens the listed Hexagon revision. The report explains whether Lean covers the principal statement in its model or supporting results. See [proof scope](CLOSURE.md) for details. The finite-geometry target is checked separately.
 
 | Paper | Title | Publication | Lean build |
 |---:|---|---|---|
@@ -70,6 +70,7 @@ The ten papers below share the default `DiscreteGeometry` build. Each badge show
 | [018](preprints/polyhex-area-spectrum/paper.pdf) | The convex hull area spectrum of polyhexes | [Hexagon 2612.07107v1](https://hexagonmath.org/abs/2612.07107v1) · 24 December 2026 | [![Paperlane build for 2612.07107v1](https://pragyaangaur.dev/paperlane/lean/hexagon/2612.07107.svg)](https://pragyaangaur.dev/paperlane/check.html?paper=hexagon%3A2612.07107v1) |
 | [008](preprints/perfect-polycubes/paper.pdf) | A tree criterion and a counting formula for polycubes of maximum convex hull volume | [Hexagon 2612.07658v2](https://hexagonmath.org/abs/2612.07658v2) · 25 December 2026 | [![Paperlane build for 2612.07658v2](https://pragyaangaur.dev/paperlane/lean/hexagon/2612.07658.svg)](https://pragyaangaur.dev/paperlane/check.html?paper=hexagon%3A2612.07658v2) |
 | [040](preprints/hexagons-and-binary-forms/paper.pdf) | Lattice hexagons and marked binary quadratic forms | [Hexagon 2612.08245v1](https://hexagonmath.org/abs/2612.08245v1) · 26 December 2026 | [![Paperlane build for 2612.08245v1](https://pragyaangaur.dev/paperlane/lean/hexagon/2612.08245.svg)](https://pragyaangaur.dev/paperlane/check.html?paper=hexagon%3A2612.08245v1) |
+| [147](preprints/final-array/paper.pdf) | Seven spatial segments of prescribed lengths and the last exceptional three-form | [Hexagon 2612.08819v1](https://hexagonmath.org/abs/2612.08819v1) · 27 December 2026 | Supporting lemmas · [shared build](https://pragyaangaur.dev/paperlane/lean/pragyaangaur/discrete-geometry.html) |
 
 ## Palomar Registry
 
