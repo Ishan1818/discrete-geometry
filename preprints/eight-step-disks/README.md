@@ -23,7 +23,7 @@ Run `python3 -B reduction.py` for Section 5. This longer check enumerates all pa
 - `endavg` and `avg` specify signed copies of the two-flip forms of Paper 148 and of other disk words, respectively. Each row gives an integer mass, source word, permutation from target to source, sign mask on the target and overall sign bit.
 - `pair` checks the paired link obstruction of Paper 147. For `tail` the checker uses Theorem 7 of that paper, then the indicated polynomial in four sets of variables.
 - `limit` selects the coordinate for the weight split and the index for the link derivative. The two tests cover either side of the split.
-- `open` marks the [63 retained words](open.txt). Together with 21 dependent averages these account for 168 unordered pairs. The verifier checks this dependency statement. No inequality for the retained words is assumed in the count of 23,215.
+- `open` marks the [63 retained words](open.txt). Together with 21 dependent averages these account for 168 unordered pairs. The verifier checks this dependency statement. No inequality for the retained words is assumed in the count of 23,223.
 
 [graphs.txt](graphs.txt) records the fifteen graph types that still have conditional pairs. Each line gives the upper triangle of the adjacency matrix in the vertex order described in Section 5. A graph on this list can have many cycles already covered by the comparison.
 
