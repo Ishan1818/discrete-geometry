@@ -71,6 +71,7 @@ The papers below share the default `DiscreteGeometry` build. Each badge shows th
 | [008](preprints/perfect-polycubes/paper.pdf) | A tree criterion and a counting formula for polycubes of maximum convex hull volume | [Hexagon 2612.07658v2](https://hexagonmath.org/abs/2612.07658v2) · 25 December 2026 | [![Paperlane build for 2612.07658v2](https://pragyaangaur.dev/paperlane/lean/hexagon/2612.07658.svg)](https://pragyaangaur.dev/paperlane/check.html?paper=hexagon%3A2612.07658v2) |
 | [040](preprints/hexagons-and-binary-forms/paper.pdf) | Lattice hexagons and marked binary quadratic forms | [Hexagon 2612.08245v1](https://hexagonmath.org/abs/2612.08245v1) · 26 December 2026 | [![Paperlane build for 2612.08245v1](https://pragyaangaur.dev/paperlane/lean/hexagon/2612.08245.svg)](https://pragyaangaur.dev/paperlane/check.html?paper=hexagon%3A2612.08245v1) |
 | [147](preprints/final-array/paper.pdf) | Seven spatial segments of prescribed lengths and the last exceptional three-form | [Hexagon 2612.08819v1](https://hexagonmath.org/abs/2612.08819v1) · 27 December 2026 | Supporting lemmas · [shared build](https://pragyaangaur.dev/paperlane/lean/pragyaangaur/discrete-geometry.html) |
+| [148](preprints/binary-compression/paper.pdf) | Compression of binary determinant sums and a stronger variation bound for spatial paths | [Hexagon 2612.09823v1](https://hexagonmath.org/abs/2612.09823v1) · 28 December 2026 | Supporting lemmas · [shared build](https://pragyaangaur.dev/paperlane/lean/pragyaangaur/discrete-geometry.html) |
 
 ## Palomar Registry
 
