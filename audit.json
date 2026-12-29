@@ -286,7 +286,7 @@
       "\"line classes\" \"PG(3,7)\" Gavrilyuk 18 21 24 Cameron Liebler",
       "\"Cameron-Liebler line classes\" \"21\" \"24\" q=7 18 Matkin PG(3,5)",
       "\"PG(3,5)\" Gavrilyuk Matkin Cameron Liebler 18 arxiv",
-      "\"Cameron-Liebler line classes\" \"PG(3, 7)\" classes parameter line 2026 arxiv"
+      "\"Cameron-Liebler\" \"PG(3, 7)\" classes parameter line 2026 arxiv"
     ],
     "additional_sources": []
   },
@@ -750,7 +750,9 @@
       "asymmetric covering codes D(8,2) binary latest bounds 2026",
       "\"asymmetric covering codes\" radius 2 D(n,R) binary table",
       "\"asymmetric binary covering codes\" 2026 D(7,2) exact",
+      "\"asymmetric covering\" codes D(n,2) 23 14 table downward directed hypercube domination 2026",
       "\"asymmetric\" \"covering\" \"23\" radius one K+ codes 8 downward OEIS",
+      "\"asymmetric\" \"radius 2\" downward covering codes D(9,2) 40 23 table",
       "\"asymmetric covering codes\" table \"radius two\" binary D(n,R) 14 23 40 9",
       "\"downward\" asymmetric covering K+(n,2) binary 9 radius 2 2026",
       "site:oeis.org \"3, 5, 8, 14, 23\" covering codes asymmetric",
